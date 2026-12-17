@@ -1,4 +1,20 @@
 import 'dart:io';
-void main(){
-
+void main() {
+//Write a program to check whether an alphabet is a vowel or consonant. Vowel alphabet is
+// (a,i,o,u,e)
+// Consonant : rest of alphabets
+//how about taking an entire word ? and checking first letter like making string list and reading first index ?
+  try {
+    print("enter a word to check if it starts with a voul or a consonant");
+    String word = stdin.readLineSync()!;
+    List<String> wordlist = word.split('');
+    if (wordlist[0] == 'a' || wordlist[0] == 'i' || wordlist[0] == 'o' ||
+        wordlist[0] == 'u' || wordlist[0] == 'e')
+      print("this word is a voul it takes an");
+    else
+      print("this word`s not a voul it takes a");
+  }
+  on Exception catch (e){
+    print(e);
+  }
 }

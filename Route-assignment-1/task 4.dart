@@ -4,6 +4,16 @@ void main(){
 // eligible forcasting his/her own
 // Hint if age >=21 then it eligible for casting vote
 print("enter your age");
+try {
   int age =int.parse(stdin.readLineSync()!);
 
+  if (age >= 21)
+    print("you can vote ");
+  else
+    print(
+        "sorry you can`t vote yet"); //if i do execption handling do i get extra points ? uptade: i did it anyway
+}
+on Exception catch(e){
+  print('$e');
+}
 }
