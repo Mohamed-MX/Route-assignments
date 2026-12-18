@@ -19,7 +19,7 @@ switch(grade) {
   break;
   case 'c' : print('Good');
   break;
-  case 'd' : print('do better'); 
+  case 'd' : print('do better');  //// d for do better
   break;
   case 'f' : print('Failed');
   break;
