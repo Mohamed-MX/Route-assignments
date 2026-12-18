@@ -5,14 +5,14 @@ void main() {
 // Consonant : rest of alphabets
 //how about taking an entire word ? and checking first letter like making string list and reading first index ?
   try {
-    print("enter a word to check if it starts with a voul or a consonant");
-    String word = stdin.readLineSync()!;
+    print("enter a word to check if it starts with a vowel or a consonant");
+    String word = stdin.readLineSync()!.toLowerCase(); // I forgot .toLowerCase
     List<String> wordlist = word.split('');
     if (wordlist[0] == 'a' || wordlist[0] == 'i' || wordlist[0] == 'o' ||
         wordlist[0] == 'u' || wordlist[0] == 'e')
-      print("this word is a voul it takes an");
+      print("this word is a vowel it takes an");
     else
-      print("this word`s not a voul it takes a");
+      print("this word`s not a vowel it takes a");
   }
   on Exception catch (e){
     print(e);
