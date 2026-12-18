@@ -19,6 +19,8 @@ switch(grade) {
   break;
   case 'c' : print('Good');
   break;
+  case 'd' : print('do better'); 
+  break;
   case 'f' : print('Failed');
   break;
   default: print('please enter a , b , c, or f');
