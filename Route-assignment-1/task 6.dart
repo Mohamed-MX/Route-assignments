@@ -9,9 +9,16 @@ void main(){
   int num2=int.parse(stdin.readLineSync()!);
   int num3=int.parse(stdin.readLineSync()!);
   int? max;
+  int? min;
   num1>num2 ?  max =num1:max=num2 ;
   max>num3 ?  max =max:max=num3 ;
-print("max number is $max");
+
+    num1>num2 ?  min =num2:min=num1 ;
+    min < num3 ?  min =min:min=num3 ;
+
+  print("max number is $max");
+print("min number is $min"); //// added minimum
+
   }
   on Exception catch(e){
     print(e);
