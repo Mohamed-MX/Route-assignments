@@ -15,7 +15,6 @@ on Exception catch (e){
 
 
 
-
  ///////////// solution 2 old
 //   print('please eneter a number to check if it`s even or odd');
 //   try{
