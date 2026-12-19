@@ -14,7 +14,7 @@ void main() {
     else
       print("this word`s not a vowel it takes a");
   }
-  on Exception catch (e){
+  on RangeError catch (e) {
     print(e);
   }
 }
