@@ -11,7 +11,7 @@ try {
   double radiusOfCylinder = double.parse(stdin.readLineSync()!);
   print("please enter length Of Cylinder");
   double lengthOfCylinder = double.parse(stdin.readLineSync()!);
-  double areaOfCylinder=radiusOfCylinder *lengthOfCylinder * pi;
+  double areaOfCylinder=radiusOfCylinder *radiusOfCylinder * pi;
   double volumeOfCylinder = lengthOfCylinder * areaOfCylinder; ////////  camel case and added the volume
   print("area of Cylinder = ${areaOfCylinder.toStringAsFixed(2)} area units");
   print("Volume of Cylinder = ${volumeOfCylinder.toStringAsFixed(2)} volume units");
